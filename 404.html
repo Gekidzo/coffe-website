@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Страница не найдена — Кофейня «Зерно»</title>
+  <meta name="description" content="Такой страницы нет. Вернитесь на главную страницу кофейни «Зерно».">
+  <meta name="theme-color" content="#4B2E1E">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="css/style.min.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">
+        <img src="img/logo.svg" width="160" height="40" alt="Кофейня «Зерно» — на главную">
+      </a>
+
+      <button class="burger" type="button"
+              aria-label="Открыть меню"
+              aria-expanded="false"
+              aria-controls="nav">
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Основное меню">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link">Главная</a></li>
+          <li><a href="services.html" class="nav__link">Меню</a></li>
+          <li><a href="prices.html" class="nav__link">Цены</a></li>
+          <li><a href="promo.html" class="nav__link">Акции</a></li>
+          <li><a href="contacts.html" class="nav__link">Контакты</a></li>
+        </ul>
+        <a href="tel:+77000000000" class="btn nav__call">Позвонить</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page page--center">
+      <div class="container">
+        <h1 class="page__title">Страница не найдена</h1>
+        <p>Похоже, эта чашка уже выпита. Вернитесь на главную или посмотрите меню.</p>
+        <a href="index.html" class="btn">На главную</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <a href="index.html" class="footer__logo">
+        <img src="img/logo.svg" width="160" height="40" alt="Кофейня «Зерно»">
+      </a>
+      <div class="footer__contacts">
+        <a class="footer__link" href="tel:+77000000000">
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="img/sprite.svg#icon-phone"></use></svg>
+          +7 (700) 000-00-00
+        </a>
+        <p class="footer__link">
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="img/sprite.svg#icon-pin"></use></svg>
+          ул. Примерная, 10
+        </p>
+      </div>
+      <nav class="footer__nav" aria-label="Меню в подвале">
+        <a href="services.html">Меню</a>
+        <a href="prices.html">Цены</a>
+        <a href="promo.html">Акции</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+      <p class="footer__copy">© 2026 Кофейня «Зерно»</p>
+    </div>
+  </footer>
+  <button class="to-top" type="button" aria-label="Наверх" hidden>
+    <svg class="icon" aria-hidden="true" focusable="false"><use href="img/sprite.svg#icon-arrow-up"></use></svg>
+  </button>
+</body>
+</html>

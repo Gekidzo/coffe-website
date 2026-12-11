@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Кофейня «Зерно» — свежий кофе каждый день</title>
+  <meta name="description" content="Кофейня «Зерно»: свежеобжаренный кофе, домашняя выпечка и Wi-Fi. Забронируйте столик онлайн.">
+  <meta name="theme-color" content="#4B2E1E">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Кофейня «Зерно»">
+  <meta property="og:description" content="Свежеобжаренный кофе и домашняя выпечка в центре города">
+  <meta property="og:image" content="https://gekidzo.github.io/zerno-site/img/og-image.jpg">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="css/style.min.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">
+        <img src="img/logo.svg" width="160" height="40" alt="Кофейня «Зерно» — на главную">
+      </a>
+
+      <button class="burger" type="button"
+              aria-label="Открыть меню"
+              aria-expanded="false"
+              aria-controls="nav">
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Основное меню">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link nav__link--active" aria-current="page">Главная</a></li>
+          <li><a href="services.html" class="nav__link">Меню</a></li>
+          <li><a href="prices.html" class="nav__link">Цены</a></li>
+          <li><a href="promo.html" class="nav__link">Акции</a></li>
+          <li><a href="contacts.html" class="nav__link">Контакты</a></li>
+        </ul>
+        <a href="tel:+77000000000" class="btn nav__call">Позвонить</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <h1 class="hero__title">Кофейня «Зерно»</h1>
+          <p class="hero__subtitle">Свежеобжаренный кофе и домашняя выпечка в центре города</p>
+          <div class="hero__actions">
+            <a href="contacts.html" class="btn">Забронировать столик</a>
+            <button class="btn btn--outline" type="button" data-open-dialog="hours">Часы работы</button>
+          </div>
+        </div>
+        <picture class="hero__media">
+          <!-- ПК и планшет: широкое фото -->
+          <source media="(min-width: 768px)"
+                  srcset="img/coffee-800.webp 800w, img/coffee-1200.webp 1200w"
+                  sizes="(min-width: 1024px) 50vw, 100vw">
+          <!-- Телефон: квадратное фото -->
+          <img src="img/coffee-square-600.webp" width="600" height="600"
+               fetchpriority="high"
+               alt="Чашка капучино на деревянном столе">
+        </picture>
+      </div>
+    </section>
+
+    <svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 0 H1440 V40 C1080 80 360 0 0 40 Z"/>
+    </svg>
+
+    <section class="features">
+      <div class="container">
+        <h2 class="section-title">Почему выбирают нас</h2>
+        <div class="features__list">
+          <article class="feature">
+            <svg class="icon icon--big" aria-hidden="true" focusable="false"><use href="img/sprite.svg#icon-fire"></use></svg>
+            <h3 class="feature__title">Свежая обжарка</h3>
+            <p class="feature__text">Обжариваем зерно каждую неделю небольшими партиями.</p>
+          </article>
+          <article class="feature">
+            <svg class="icon icon--big" aria-hidden="true" focusable="false"><use href="img/sprite.svg#icon-cake"></use></svg>
+            <h3 class="feature__title">Домашняя выпечка</h3>
+            <p class="feature__text">Круассаны и пироги печём каждое утро.</p>
+          </article>
+          <article class="feature">
+            <svg class="icon icon--big" aria-hidden="true" focusable="false"><use href="img/sprite.svg#icon-wifi"></use></svg>
+            <h3 class="feature__title">Wi-Fi и розетки</h3>
+            <p class="feature__text">Удобно учиться и работать за любым столиком.</p>
+          </article>
+          <article class="feature">
+            <svg class="icon icon--big" aria-hidden="true" focusable="false"><use href="img/sprite.svg#icon-star"></use></svg>
+            <h3 class="feature__title">Скидки для студентов</h3>
+            <p class="feature__text">По студенческому билету минус 10% на весь кофе до 14:00.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container about__inner">
+        <div class="about__text">
+          <h2 class="section-title">О нас</h2>
+          <p>«Зерно» открылась в 2022 году как маленькая кофейня рядом с университетом. Мы хотели
+             сделать место, где можно спокойно подготовиться к паре, встретиться с друзьями и выпить
+             по-настоящему вкусный кофе.</p>
+          <p>Зерно мы обжариваем сами и берём у небольших ферм. Каждую неделю в меню появляется новый
+             сорт, а выпечка готовится у нас на кухне с раннего утра.</p>
+          <p>Гостей у нас не торопят: можно просидеть весь вечер за одной чашкой, зарядить телефон
+             и поработать за ноутбуком.</p>
+          <ul class="about__list">
+            <li>Собственная обжарка зерна</li>
+            <li>Выпечка каждое утро</li>
+            <li>Бесплатный Wi-Fi и розетки у каждого стола</li>
+            <li>Скидки студентам и абонементы для постоянных гостей</li>
+          </ul>
+          <figure class="audio">
+            <figcaption>Послушайте, как звучит наша кофейня утром</figcaption>
+            <audio controls preload="none" src="audio/morning.mp3"></audio>
+          </figure>
+        </div>
+        <img class="about__img"
+             src="img/interior-800.jpg"
+             srcset="img/interior-480.webp 480w, img/interior-800.webp 800w, img/interior-1200.webp 1200w"
+             sizes="(min-width: 1024px) 50vw, 100vw"
+             width="1200" height="800" loading="lazy" alt="Светлый зал кофейни со столиками у окон">
+      </div>
+    </section>
+
+    <section class="video-block">
+      <div class="container">
+        <h2 class="section-title">Как мы готовим кофе</h2>
+        <video class="video"
+               controls
+               preload="metadata"
+               playsinline
+               poster="img/video-poster.webp"
+               width="1280" height="720">
+          <source src="video/coffee-720.mp4" data-mobile="video/coffee-480.mp4" type="video/mp4">
+          <track kind="captions" src="video/coffee.vtt" srclang="ru" label="Русский" default>
+          <track kind="captions" src="video/coffee-en.vtt" srclang="en" label="English">
+          Ваш браузер не поддерживает видео. <a href="video/coffee-720.mp4">Скачать видео</a>.
+        </video>
+      </div>
+    </section>
+
+    <section class="gallery-block">
+      <div class="container">
+        <h2 class="section-title">Наш интерьер</h2>
+        <div class="gallery">
+        <img class="gallery__item gallery__item--big" src="img/gallery-1.webp"
+             width="600" height="600" loading="lazy" alt="Зал с большими окнами">
+        <img class="gallery__item" src="img/gallery-2.webp"
+             width="600" height="600" loading="lazy" alt="Барная стойка с кофемашиной">
+        <img class="gallery__item" src="img/gallery-3.webp"
+             width="600" height="600" loading="lazy" alt="Тарелка с круассанами">
+        <img class="gallery__item" src="img/gallery-4.webp"
+             width="600" height="600" loading="lazy" alt="Чашка капучино на деревянном столе">
+        <img class="gallery__item" src="img/gallery-5.webp"
+             width="600" height="600" loading="lazy" alt="Чайник с зелёным чаем">
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews">
+      <div class="container">
+        <div class="reviews__head">
+          <h2 class="section-title">Отзывы гостей</h2>
+          <div class="reviews__controls">
+            <button class="slider-btn" type="button" data-dir="-1" aria-label="Предыдущий отзыв">‹</button>
+            <button class="slider-btn" type="button" data-dir="1" aria-label="Следующий отзыв">›</button>
+          </div>
+        </div>
+
+        <div class="reviews__track" tabindex="0" role="region" aria-label="Отзывы">
+          <blockquote class="review">
+            <p>Лучшее место, чтобы готовиться к сессии: тихо и вкусный капучино.</p>
+            <footer>— Айгерим, студентка</footer>
+          </blockquote>
+          <blockquote class="review">
+            <p>Заказываю круассаны каждое утро по дороге в офис. Всегда свежие.</p>
+            <footer>— Данияр, менеджер</footer>
+          </blockquote>
+          <blockquote class="review">
+            <p>Приятно, что есть овсяное молоко, и бариста подскажет, что выбрать.</p>
+            <footer>— Марина, дизайнер</footer>
+          </blockquote>
+          <blockquote class="review">
+            <p>Забронировали столик через сайт за минуту. Администратор перезвонила сразу.</p>
+            <footer>— Ерлан, предприниматель</footer>
+          </blockquote>
+          <blockquote class="review">
+            <p>Работаю тут по пятницам: быстрый Wi-Fi и розетки у каждого стола.</p>
+            <footer>— Алина, программист</footer>
+          </blockquote>
+        </div>
+        <div class="reviews__dots"></div>
+      </div>
+    </section>
+
+    <section class="faq">
+      <div class="container">
+        <h2 class="section-title">Частые вопросы</h2>
+
+      <details class="faq__item" name="faq">
+        <summary class="faq__question">Можно ли прийти с ноутбуком?</summary>
+        <div class="faq__answer">
+          <p>Да, у каждого стола есть розетка, Wi-Fi бесплатный.</p>
+        </div>
+      </details>
+
+      <details class="faq__item" name="faq">
+        <summary class="faq__question">Есть ли растительное молоко?</summary>
+        <div class="faq__answer">
+          <p>Да: овсяное, миндальное и кокосовое. Доплата 200 ₸.</p>
+        </div>
+      </details>
+
+      <details class="faq__item" name="faq">
+        <summary class="faq__question">Можно ли прийти с собакой?</summary>
+        <div class="faq__answer">
+          <p>Да, у нас есть зона для гостей с питомцами и миска с водой.</p>
+        </div>
+      </details>
+
+      <details class="faq__item" name="faq">
+        <summary class="faq__question">Продаёте ли вы зерно с собой?</summary>
+        <div class="faq__answer">
+          <p>Да, свежую обжарку в упаковке 250 г и 1 кг. Помолем под вашу кофемашину.</p>
+        </div>
+      </details>
+
+      <details class="faq__item" name="faq">
+        <summary class="faq__question">Как отменить бронь столика?</summary>
+        <div class="faq__answer">
+          <p>Позвоните нам по телефону или напишите, не позже чем за час до визита.</p>
+        </div>
+      </details>
+
+        <form class="subscribe" id="subscribe-form" novalidate>
+          <h3 class="subscribe__title">Подпишитесь на новости и акции</h3>
+          <div class="subscribe__row">
+            <label class="visually-hidden" for="sub-email">E-mail для подписки</label>
+            <input class="form__input" id="sub-email" name="email" type="email"
+                   autocomplete="email" enterkeyhint="send" placeholder="E-mail" required>
+            <button class="btn" type="submit">Подписаться</button>
+          </div>
+          <p class="form__success" role="status" hidden>Спасибо! Первое письмо придёт на этой неделе.</p>
+        </form>
+      </div>
+    </section>
+
+    <dialog class="dialog" id="hours" aria-labelledby="hours-title">
+      <div class="dialog__body">
+        <h2 id="hours-title">Часы работы</h2>
+        <p>Пн–Пт: 8:00–22:00<br>Сб–Вс: 9:00–23:00</p>
+        <form method="dialog">
+          <button class="btn">Понятно</button>
+        </form>
+      </div>
+    </dialog>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <a href="index.html" class="footer__logo">
+        <img src="img/logo.svg" width="160" height="40" alt="Кофейня «Зерно»">
+      </a>
+      <div class="footer__contacts">
+        <a class="footer__link" href="tel:+77000000000">
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="img/sprite.svg#icon-phone"></use></svg>
+          +7 (700) 000-00-00
+        </a>
+        <p class="footer__link">
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="img/sprite.svg#icon-pin"></use></svg>
+          ул. Примерная, 10
+        </p>
+      </div>
+      <nav class="footer__nav" aria-label="Меню в подвале">
+        <a href="services.html">Меню</a>
+        <a href="prices.html">Цены</a>
+        <a href="promo.html">Акции</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+      <p class="footer__copy">© 2026 Кофейня «Зерно»</p>
+    </div>
+  </footer>
+  <button class="to-top" type="button" aria-label="Наверх" hidden>
+    <svg class="icon" aria-hidden="true" focusable="false"><use href="img/sprite.svg#icon-arrow-up"></use></svg>
+  </button>
+</body>
+</html>

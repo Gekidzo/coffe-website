@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Меню — Кофейня «Зерно»</title>
+  <meta name="description" content="Меню кофейни «Зерно»: кофе, чай, десерты и завтраки. Цены в тенге, заказ по телефону.">
+  <meta name="theme-color" content="#4B2E1E">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="css/style.min.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">
+        <img src="img/logo.svg" width="160" height="40" alt="Кофейня «Зерно» — на главную">
+      </a>
+
+      <button class="burger" type="button"
+              aria-label="Открыть меню"
+              aria-expanded="false"
+              aria-controls="nav">
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Основное меню">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link">Главная</a></li>
+          <li><a href="services.html" class="nav__link nav__link--active" aria-current="page">Меню</a></li>
+          <li><a href="prices.html" class="nav__link">Цены</a></li>
+          <li><a href="promo.html" class="nav__link">Акции</a></li>
+          <li><a href="contacts.html" class="nav__link">Контакты</a></li>
+        </ul>
+        <a href="tel:+77000000000" class="btn nav__call">Позвонить</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page">
+      <div class="container">
+        <h1 class="page__title">Меню</h1>
+
+        <!-- Быстрые переходы по разделам -->
+        <nav class="chips" aria-label="Разделы меню">
+        <a href="#coffee" class="chip"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/sprite.svg#icon-cup"></use></svg> Кофе</a>
+        <a href="#tea" class="chip"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/sprite.svg#icon-teapot"></use></svg> Чай</a>
+        <a href="#desserts" class="chip"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/sprite.svg#icon-cake"></use></svg> Десерты</a>
+        <a href="#breakfast" class="chip"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/sprite.svg#icon-sun"></use></svg> Завтраки</a>
+        </nav>
+
+      <h2 class="menu-section" id="coffee">Кофе</h2>
+      <div class="menu-grid">
+        <article class="product">
+          <span class="product__badge">Хит</span>
+          <img class="product__img" src="img/menu-cappuccino-600.webp"
+               width="600" height="450" loading="lazy" alt="Капучино в белой чашке">
+          <div class="product__body">
+            <h3 class="product__title">Капучино</h3>
+            <p class="product__text">Эспрессо, молоко, нежная пенка. 300 мл.</p>
+            <div class="product__footer">
+              <span class="product__price">1 200 ₸</span>
+              <a href="contacts.html" class="btn btn--small">Заказать</a>
+            </div>
+          </div>
+        </article>
+        <article class="product">
+          <img class="product__img" src="img/menu-latte-600.webp"
+               width="600" height="450" loading="lazy" alt="Латте с рисунком на пенке">
+          <div class="product__body">
+            <h3 class="product__title">Латте</h3>
+            <p class="product__text">Мягкий кофе с большим количеством молока. 350 мл.</p>
+            <div class="product__footer">
+              <span class="product__price">1 300 ₸</span>
+              <a href="contacts.html" class="btn btn--small">Заказать</a>
+            </div>
+          </div>
+        </article>
+        <article class="product">
+          <img class="product__img" src="img/menu-espresso-600.webp"
+               width="600" height="450" loading="lazy" alt="Чашка эспрессо у барной стойки">
+          <div class="product__body">
+            <h3 class="product__title">Эспрессо</h3>
+            <p class="product__text">Крепкий и насыщенный, двойная порция. 40 мл.</p>
+            <div class="product__footer">
+              <span class="product__price">800 ₸</span>
+              <a href="contacts.html" class="btn btn--small">Заказать</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <h2 class="menu-section" id="tea">Чай</h2>
+      <div class="menu-grid">
+        <article class="product">
+          <img class="product__img" src="img/menu-green-tea-600.webp"
+               width="600" height="450" loading="lazy" alt="Чайник с зелёным чаем">
+          <div class="product__body">
+            <h3 class="product__title">Зелёный чай</h3>
+            <p class="product__text">Сенча с жасмином, подаём в чайнике. 400 мл.</p>
+            <div class="product__footer">
+              <span class="product__price">1 000 ₸</span>
+              <a href="contacts.html" class="btn btn--small">Заказать</a>
+            </div>
+          </div>
+        </article>
+        <article class="product">
+          <img class="product__img" src="img/menu-black-tea-600.webp"
+               width="600" height="450" loading="lazy" alt="Чайник с чёрным чаем">
+          <div class="product__body">
+            <h3 class="product__title">Чёрный чай</h3>
+            <p class="product__text">Ассам с лимоном и мёдом. 400 мл.</p>
+            <div class="product__footer">
+              <span class="product__price">1 000 ₸</span>
+              <a href="contacts.html" class="btn btn--small">Заказать</a>
+            </div>
+          </div>
+        </article>
+        <article class="product">
+          <img class="product__img" src="img/menu-herbal-tea-600.webp"
+               width="600" height="450" loading="lazy" alt="Чайник с травяным чаем">
+          <div class="product__body">
+            <h3 class="product__title">Травяной чай</h3>
+            <p class="product__text">Мята, мелисса и чабрец с гор. 400 мл.</p>
+            <div class="product__footer">
+              <span class="product__price">1 100 ₸</span>
+              <a href="contacts.html" class="btn btn--small">Заказать</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <h2 class="menu-section" id="desserts">Десерты</h2>
+      <div class="menu-grid">
+        <article class="product">
+          <span class="product__badge">Хит</span>
+          <img class="product__img" src="img/menu-cake-600.webp"
+               width="600" height="450" loading="lazy" alt="Кусок вишнёвого торта">
+          <div class="product__body">
+            <h3 class="product__title">Вишнёвый торт</h3>
+            <p class="product__text">Шоколадный бисквит и вишня. 130 г.</p>
+            <div class="product__footer">
+              <span class="product__price">1 800 ₸</span>
+              <a href="contacts.html" class="btn btn--small">Заказать</a>
+            </div>
+          </div>
+        </article>
+        <article class="product">
+          <img class="product__img" src="img/menu-cheesecake-600.webp"
+               width="600" height="450" loading="lazy" alt="Кусок чизкейка с ягодами">
+          <div class="product__body">
+            <h3 class="product__title">Чизкейк</h3>
+            <p class="product__text">Нежный, на песочной основе, с ягодным соусом. 120 г.</p>
+            <div class="product__footer">
+              <span class="product__price">1 700 ₸</span>
+              <a href="contacts.html" class="btn btn--small">Заказать</a>
+            </div>
+          </div>
+        </article>
+        <article class="product">
+          <img class="product__img" src="img/menu-cookies-600.webp"
+               width="600" height="450" loading="lazy" alt="Три печенья с шоколадом">
+          <div class="product__body">
+            <h3 class="product__title">Печенье с шоколадом</h3>
+            <p class="product__text">Три штуки, пекут сегодня утром.</p>
+            <div class="product__footer">
+              <span class="product__price">900 ₸</span>
+              <a href="contacts.html" class="btn btn--small">Заказать</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <h2 class="menu-section" id="breakfast">Завтраки</h2>
+      <div class="menu-grid">
+        <article class="product">
+          <img class="product__img" src="img/menu-eggs-600.webp"
+               width="600" height="450" loading="lazy" alt="Тарелка с яичницей">
+          <div class="product__body">
+            <h3 class="product__title">Яичница с овощами</h3>
+            <p class="product__text">Два яйца, помидоры, зелень и тост. 250 г.</p>
+            <div class="product__footer">
+              <span class="product__price">2 200 ₸</span>
+              <a href="contacts.html" class="btn btn--small">Заказать</a>
+            </div>
+          </div>
+        </article>
+        <article class="product">
+          <img class="product__img" src="img/menu-porridge-600.webp"
+               width="600" height="450" loading="lazy" alt="Овсяная каша с ягодами">
+          <div class="product__body">
+            <h3 class="product__title">Овсяная каша</h3>
+            <p class="product__text">На молоке, с ягодами и мёдом. 280 г.</p>
+            <div class="product__footer">
+              <span class="product__price">1 600 ₸</span>
+              <a href="contacts.html" class="btn btn--small">Заказать</a>
+            </div>
+          </div>
+        </article>
+        <article class="product">
+          <img class="product__img" src="img/menu-toast-600.webp"
+               width="600" height="450" loading="lazy" alt="Тост с авокадо">
+          <div class="product__body">
+            <h3 class="product__title">Тост с авокадо</h3>
+            <p class="product__text">Хлеб на закваске, авокадо и яйцо пашот. 220 г.</p>
+            <div class="product__footer">
+              <span class="product__price">2 400 ₸</span>
+              <a href="contacts.html" class="btn btn--small">Заказать</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      </div>
+    </section>
+  </main>
+
+  <a href="tel:+77000000000" class="mobile-cta">Позвонить и заказать</a>
+  <footer class="footer">
+    <div class="container footer__grid">
+      <a href="index.html" class="footer__logo">
+        <img src="img/logo.svg" width="160" height="40" alt="Кофейня «Зерно»">
+      </a>
+      <div class="footer__contacts">
+        <a class="footer__link" href="tel:+77000000000">
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="img/sprite.svg#icon-phone"></use></svg>
+          +7 (700) 000-00-00
+        </a>
+        <p class="footer__link">
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="img/sprite.svg#icon-pin"></use></svg>
+          ул. Примерная, 10
+        </p>
+      </div>
+      <nav class="footer__nav" aria-label="Меню в подвале">
+        <a href="services.html">Меню</a>
+        <a href="prices.html">Цены</a>
+        <a href="promo.html">Акции</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+      <p class="footer__copy">© 2026 Кофейня «Зерно»</p>
+    </div>
+  </footer>
+  <button class="to-top" type="button" aria-label="Наверх" hidden>
+    <svg class="icon" aria-hidden="true" focusable="false"><use href="img/sprite.svg#icon-arrow-up"></use></svg>
+  </button>
+</body>
+</html>

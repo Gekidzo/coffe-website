@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Цены — Кофейня «Зерно»</title>
+  <meta name="description" content="Цены кофейни «Зерно»: напитки, абонементы для студентов и постоянных гостей, готовые наборы.">
+  <meta name="theme-color" content="#4B2E1E">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="css/style.min.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">
+        <img src="img/logo.svg" width="160" height="40" alt="Кофейня «Зерно» — на главную">
+      </a>
+
+      <button class="burger" type="button"
+              aria-label="Открыть меню"
+              aria-expanded="false"
+              aria-controls="nav">
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Основное меню">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link">Главная</a></li>
+          <li><a href="services.html" class="nav__link">Меню</a></li>
+          <li><a href="prices.html" class="nav__link nav__link--active" aria-current="page">Цены</a></li>
+          <li><a href="promo.html" class="nav__link">Акции</a></li>
+          <li><a href="contacts.html" class="nav__link">Контакты</a></li>
+        </ul>
+        <a href="tel:+77000000000" class="btn nav__call">Позвонить</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page">
+      <div class="container">
+        <h1 class="page__title">Цены</h1>
+
+        <table class="price-table">
+          <caption>Кофе и напитки</caption>
+          <thead>
+            <tr>
+              <th scope="col">Напиток</th>
+              <th scope="col">Объём</th>
+              <th scope="col">Цена</th>
+              <th scope="col">Время</th>
+            </tr>
+          </thead>
+          <tbody>
+      <tr>
+        <td data-label="Напиток">Эспрессо</td>
+        <td data-label="Объём">40 мл</td>
+        <td data-label="Цена">800 ₸</td>
+        <td data-label="Время">2 мин</td>
+      </tr>
+      <tr>
+        <td data-label="Напиток">Американо</td>
+        <td data-label="Объём">250 мл</td>
+        <td data-label="Цена">900 ₸</td>
+        <td data-label="Время">3 мин</td>
+      </tr>
+      <tr>
+        <td data-label="Напиток">Капучино</td>
+        <td data-label="Объём">300 мл</td>
+        <td data-label="Цена">1 200 ₸</td>
+        <td data-label="Время">4 мин</td>
+      </tr>
+      <tr>
+        <td data-label="Напиток">Латте</td>
+        <td data-label="Объём">350 мл</td>
+        <td data-label="Цена">1 300 ₸</td>
+        <td data-label="Время">4 мин</td>
+      </tr>
+      <tr>
+        <td data-label="Напиток">Флэт уайт</td>
+        <td data-label="Объём">200 мл</td>
+        <td data-label="Цена">1 400 ₸</td>
+        <td data-label="Время">4 мин</td>
+      </tr>
+      <tr>
+        <td data-label="Напиток">Раф</td>
+        <td data-label="Объём">300 мл</td>
+        <td data-label="Цена">1 500 ₸</td>
+        <td data-label="Время">5 мин</td>
+      </tr>
+      <tr>
+        <td data-label="Напиток">Какао</td>
+        <td data-label="Объём">300 мл</td>
+        <td data-label="Цена">1 200 ₸</td>
+        <td data-label="Время">4 мин</td>
+      </tr>
+      <tr>
+        <td data-label="Напиток">Чай в чайнике</td>
+        <td data-label="Объём">400 мл</td>
+        <td data-label="Цена">1 000 ₸</td>
+        <td data-label="Время">5 мин</td>
+      </tr>
+          </tbody>
+        </table>
+
+        <h2 class="menu-section">Сравнение абонементов</h2>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Сравнение абонементов">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th scope="col">Абонемент</th>
+                <th scope="col">Чашек в месяц</th>
+                <th scope="col">Цена</th>
+                <th scope="col">Скидка на десерты</th>
+                <th scope="col">Бронь столика</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Студент</th>
+                <td>10</td><td>9 000 ₸</td><td>5%</td><td>—</td>
+              </tr>
+              <tr>
+                <th scope="row">Стандарт</th>
+                <td>20</td><td>17 000 ₸</td><td>10%</td><td>да</td>
+              </tr>
+              <tr>
+                <th scope="row">Безлимит</th>
+                <td>∞</td><td>30 000 ₸</td><td>15%</td><td>да</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 class="menu-section">Наборы</h2>
+        <div class="plans">
+        <div class="plan">
+          <h3 class="plan__title">Утро</h3>
+          <p class="plan__price">1 800 ₸</p>
+          <p>Капучино + круассан</p>
+        </div>
+        <div class="plan plan--popular">
+          <h3 class="plan__title">Обед</h3>
+          <p class="plan__price">3 200 ₸</p>
+          <p>Суп дня + сэндвич + американо</p>
+        </div>
+        <div class="plan">
+          <h3 class="plan__title">Вдвоём</h3>
+          <p class="plan__price">4 500 ₸</p>
+          <p>2 латте + 2 десерта</p>
+        </div>
+        <div class="plan">
+          <h3 class="plan__title">Компания</h3>
+          <p class="plan__price">8 900 ₸</p>
+          <p>4 напитка + большой пирог</p>
+        </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <a href="tel:+77000000000" class="mobile-cta">Позвонить и заказать</a>
+  <footer class="footer">
+    <div class="container footer__grid">
+      <a href="index.html" class="footer__logo">
+        <img src="img/logo.svg" width="160" height="40" alt="Кофейня «Зерно»">
+      </a>
+      <div class="footer__contacts">
+        <a class="footer__link" href="tel:+77000000000">
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="img/sprite.svg#icon-phone"></use></svg>
+          +7 (700) 000-00-00
+        </a>
+        <p class="footer__link">
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="img/sprite.svg#icon-pin"></use></svg>
+          ул. Примерная, 10
+        </p>
+      </div>
+      <nav class="footer__nav" aria-label="Меню в подвале">
+        <a href="services.html">Меню</a>
+        <a href="prices.html">Цены</a>
+        <a href="promo.html">Акции</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+      <p class="footer__copy">© 2026 Кофейня «Зерно»</p>
+    </div>
+  </footer>
+  <button class="to-top" type="button" aria-label="Наверх" hidden>
+    <svg class="icon" aria-hidden="true" focusable="false"><use href="img/sprite.svg#icon-arrow-up"></use></svg>
+  </button>
+</body>
+</html>
